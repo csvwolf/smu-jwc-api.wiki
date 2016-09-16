@@ -18,6 +18,8 @@ Return Value:
 
 对Session字段存在疑问: <http://codesky.me/archives/javascript-simulate-login.wind>
 
+***
+
 ## CheckLogin
 
 检查用户是否已成功登录，或已有 Cookie 是否失效，如果未失效，会自动进行登录操作。
@@ -33,6 +35,8 @@ Return Value:
 | Value | Description | Example |
 | --- | --- | --- |
 | login | (Boolean)是否登录成功 | true |
+
+***
 
 ## GetUserInfo
 
