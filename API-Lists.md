@@ -18,7 +18,7 @@ Return Value:
 
 对Session字段存在疑问: <http://codesky.me/archives/javascript-simulate-login.wind>
 
-***
+  
 
 ## CheckLogin
 
@@ -36,7 +36,7 @@ Return Value:
 | --- | --- | --- |
 | login | (Boolean)是否登录成功 | true |
 
-***
+  
 
 ## GetUserInfo
 
